@@ -1,10 +1,11 @@
 {
   "name": "review-loop",
-  "version": "1.0.0",
-  "description": "Review code changes with a Claude reviewer (latest Opus by default) in a bounded review-and-fix loop before or after filing a PR.",
+  "version": "1.1.0",
+  "description": "PR workflow skills based on t3dotgg/tstack: a Claude review-and-fix loop, plus file-pr, takeover, babysit-pr, modernize, and leaving-pr-comments.",
   "author": {
     "name": "ZebaLive"
   },
   "repository": "https://github.com/ZebaLive/skills",
-  "keywords": ["code-review", "review-loop", "claude"]
+  "license": "MIT",
+  "keywords": ["code-review", "review-loop", "pull-request", "claude"]
 }
