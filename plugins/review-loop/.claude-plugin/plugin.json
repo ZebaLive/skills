@@ -1,0 +1,10 @@
+{
+  "name": "review-loop",
+  "version": "1.0.0",
+  "description": "Review code changes with a Claude reviewer (latest Opus by default) in a bounded review-and-fix loop before or after filing a PR.",
+  "author": {
+    "name": "ZebaLive"
+  },
+  "repository": "https://github.com/ZebaLive/skills",
+  "keywords": ["code-review", "review-loop", "claude"]
+}

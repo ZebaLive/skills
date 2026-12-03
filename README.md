@@ -5,6 +5,7 @@ ZebaLive's skills for Claude Code and Codex. Each plugin holds one skill, so you
 | Plugin | What it does |
 | --- | --- |
 | [`review-prs`](plugins/review-prs/skills/review-prs/SKILL.md) | Reviews one or more GitHub PRs and writes one validated review file, sorted by severity, in depthfirst style. Re-reviews only what changed after fixes. |
+| [`review-loop`](plugins/review-loop/skills/review-loop/SKILL.md) | Reviews your change with a Claude reviewer (latest Opus by default) in a bounded review-and-fix loop. Say "review loop" or "claude loop". |
 
 ## Install in Claude Code
 
