@@ -12,6 +12,13 @@
       "version": "1.1.1",
       "source": "./plugins/review-prs",
       "category": "productivity"
+    },
+    {
+      "name": "review-loop",
+      "description": "Review code changes with a Claude reviewer (latest Opus by default) in a bounded review-and-fix loop before or after filing a PR.",
+      "version": "1.0.0",
+      "source": "./plugins/review-loop",
+      "category": "productivity"
     }
   ]
 }
