@@ -5,7 +5,7 @@ ZebaLive's skills for Claude Code and Codex. Install any plugin on its own.
 | Plugin | What it does |
 | --- | --- |
 | [`review-prs`](plugins/review-prs/skills/review-prs/SKILL.md) | Reviews one or more GitHub PRs and writes one validated review file, sorted by severity, in depthfirst style. Re-reviews only what changed after fixes. |
-| [`review-loop`](plugins/review-loop/README.md) | PR workflow skills based on [t3dotgg/tstack](https://github.com/t3dotgg/tstack): a Claude review-and-fix loop ("review loop"), plus `file-pr`, `takeover`, `babysit-pr`, `modernize`, and `leaving-pr-comments`. |
+| [`review-loop`](plugins/review-loop/README.md) | PR workflow skills based on [t3dotgg/tstack](https://github.com/t3dotgg/tstack): a Claude review-and-fix loop ("review loop"), plus `file-pr`, `takeover`, `babysit-pr`, `modernize`, `leaving-pr-comments`, `catch-up`, `full-send`, and `full-stop`. |
 
 ## Install in Claude Code
 

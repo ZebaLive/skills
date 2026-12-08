@@ -15,7 +15,7 @@
     },
     {
       "name": "review-loop",
-      "description": "PR workflow skills based on t3dotgg/tstack: a Claude review-and-fix loop, plus file-pr, takeover, babysit-pr, modernize, and leaving-pr-comments.",
+      "description": "PR workflow skills based on t3dotgg/tstack: a Claude review-and-fix loop, plus file-pr, takeover, babysit-pr, modernize, leaving-pr-comments, catch-up, full-send, and full-stop.",
       "version": "1.1.0",
       "source": "./plugins/review-loop",
       "category": "productivity"

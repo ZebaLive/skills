@@ -1,7 +1,7 @@
 {
   "name": "review-loop",
   "version": "1.1.0",
-  "description": "PR workflow skills based on t3dotgg/tstack: a Claude review-and-fix loop, plus file-pr, takeover, babysit-pr, modernize, and leaving-pr-comments.",
+  "description": "PR workflow skills based on t3dotgg/tstack: a Claude review-and-fix loop, plus file-pr, takeover, babysit-pr, modernize, leaving-pr-comments, catch-up, full-send, and full-stop.",
   "author": {
     "name": "ZebaLive"
   },
