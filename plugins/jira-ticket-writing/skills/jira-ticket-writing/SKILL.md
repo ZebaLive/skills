@@ -1,6 +1,6 @@
 ---
 name: jira-ticket-writing
-description: Write or review the text of Jira epics, stories, tasks and bugs as plain-language, outcome-based tickets - problem first, observable acceptance criteria, parent epic, Definition of Ready, blocked comments, cross-team dependencies. Use when drafting, reviewing or refining a ticket, or deciding whether it is ready. Decides content only; a Jira tool performs the operations.
+description: Write plain-language, outcome-based Jira tickets. Use when drafting or reviewing a Jira ticket.
 ---
 
 # Jira Ticket Writing
