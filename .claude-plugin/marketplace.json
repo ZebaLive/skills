@@ -19,6 +19,13 @@
       "version": "1.2.0",
       "source": "./plugins/review-loop",
       "category": "productivity"
+    },
+    {
+      "name": "jira-ticket-writing",
+      "description": "Write plain-language, outcome-based Jira tickets: problem first, observable acceptance criteria, parent epic, Definition of Ready, and explicit blockers. Decides content only; any Jira tool files them.",
+      "version": "1.0.0",
+      "source": "./plugins/jira-ticket-writing",
+      "category": "productivity"
     }
   ]
 }

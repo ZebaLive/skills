@@ -1,0 +1,10 @@
+{
+  "name": "jira-ticket-writing",
+  "version": "1.0.0",
+  "description": "Write plain-language, outcome-based Jira tickets: problem first, observable acceptance criteria, parent epic, Definition of Ready, and explicit blockers. Decides content only; any Jira tool files them.",
+  "author": {
+    "name": "ZebaLive"
+  },
+  "repository": "https://github.com/ZebaLive/skills",
+  "keywords": ["jira", "tickets", "writing", "agile"]
+}
